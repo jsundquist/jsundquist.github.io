@@ -113,6 +113,17 @@ export const DATA = {
 
   work: [
     {
+      company: "Blank Metal",
+      href: "https://www.blankmetal.ai/",
+      badges: [],
+      location: "Minneapolis, MN",
+      title: "Senior Full Stack Engineer",
+      logoUrl: "/logos/blank-metal.svg",
+      start: "Dec 2026",
+      end: "Present",
+      description: ""
+    },
+    {
       company: "FactSet",
       href: "https://factset.com",
       badges: ["Backstage", "AWS Step Functions", "Terraform", "GitHub Actions", "PostgreSQL", "MCP"],
